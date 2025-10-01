@@ -1,0 +1,35 @@
+/* src/index.css */
+/* @tailwind base;
+@tailwind components;
+@tailwind utilities; */
+
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import "react-image-lightbox/style.css";
+
+/* small project-specific additions */
+body { @apply bg-white text-gray-800; }
+
+.card {
+  @apply bg-white rounded-xl shadow-md;
+}
+.badge {
+  @apply inline-block px-3 py-1 rounded-full text-sm bg-white border border-gray-200 text-gray-700;
+}
+
+/* booking card accent */
+.booking {
+  @apply rounded-xl bg-white shadow-lg p-6;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+/* Hide scrollbar for IE, Edge and Firefox */
+.scrollbar-hide {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;     /* Firefox */
+}
